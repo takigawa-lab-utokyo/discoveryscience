@@ -25,7 +25,8 @@ nav a:hover {text-decoration:underline}
 .hero .wrap {display:grid;grid-template-columns:1.08fr 1fr;align-items:center;gap:2.7rem;padding-block:clamp(2.3rem,6vw,5.3rem)}
 .eyebrow {color:var(--gold);font-size:.86rem;text-transform:uppercase;letter-spacing:.14em;font-weight:750;margin:0 0 1rem}
 h1,h2 {font-family:Georgia,serif;font-weight:500;line-height:1.07;letter-spacing:-.035em;margin:0 0 1.25rem}
-h1 {font-size:clamp(3.25rem,6.6vw,6.1rem)}
+h1 {font-size:clamp(2.85rem,5.6vw,5.1rem)}
+.edition {display:inline-block;color:#10273c;background:var(--gold);font-size:1.55em;line-height:1.15;letter-spacing:0;text-transform:none;padding:.12em .28em;border-radius:.15em;vertical-align:baseline}
 h1 span {color:var(--gold)}
 h2 {font-size:clamp(2rem,4vw,3.35rem)}
 .tagline {font-size:clamp(1.1rem,2.3vw,1.4rem);margin:.7rem 0 1.6rem}
@@ -39,8 +40,9 @@ figure {margin:0}
 figure img {display:block;width:100%;height:auto;aspect-ratio:7/6;object-fit:cover;object-position:47% center;border-radius:.4rem}
 figcaption {font-size:.87rem;color:#dce8f2;margin-top:.55rem}
 figcaption a {color:inherit}
-.partner {background:#e9f3fa;border-bottom:1px solid var(--line);padding:1rem 0}
-.partner p {margin:0}
+.partner {background:#fff4d8;border-bottom:1px solid #ebd8a4;padding:1.35rem 0}
+.partner p {margin:0;border-inline-start:4px solid #b37913;padding-inline-start:1rem;line-height:1.45}
+.partner a {font-weight:700;font-size:clamp(1.1rem,2vw,1.4rem);color:var(--ink);text-decoration-color:#aa791e}
 .section {padding-block:clamp(2.75rem,6vw,5.25rem);scroll-margin-top:1rem}
 .section + .section {border-top:1px solid var(--line)}
 .section p {max-width:74ch}
@@ -86,7 +88,7 @@ footer .wrap {display:flex;justify-content:space-between;align-items:center;flex
   <section class="hero" aria-labelledby="title">
     <div class="wrap">
       <div>
-        <p class="eyebrow">The 30th International Conference on Discovery Science</p>
+        <p class="eyebrow">The <strong class="edition">30th</strong> International Conference on Discovery Science</p>
         <h1 id="title">Discovery Science <span>2027</span></h1>
         <p class="tagline">Three decades of discovery. Back in Japan.</p>
         <p class="when"><strong><time datetime="2027-09-20">September 20</time>–<time datetime="2027-09-24">24, 2027</time></strong><br>The University of Tokyo · Tokyo, Japan</p>
