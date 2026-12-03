@@ -18,9 +18,9 @@ a:focus-visible {outline:3px solid #ce681a;outline-offset:4px}
 .skip:focus {left:1rem;top:1rem;background:white;padding:.5rem;z-index:3}
 header {border-bottom:1px solid var(--line);background:#fff}
 header .wrap {display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-block:.7rem}
-.brand {display:inline-flex;align-items:center;gap:.8rem;flex:none;max-width:100%;color:var(--blue);text-decoration:none}
-.brand-city {border-left:1px solid var(--line);padding-left:.8rem;font-size:clamp(1rem,1.8vw,1.15rem);font-weight:750;letter-spacing:.14em}
-.brand img {display:block;width:clamp(10rem,20vw,16rem);height:auto}
+.brand {--logo-width:clamp(9rem,20vw,16rem);display:inline-flex;align-items:center;gap:.8rem;flex:none;max-width:100%;color:var(--blue);text-decoration:none}
+.brand-city {border-left:1px solid var(--line);padding-left:.8rem;font-size:calc(var(--logo-width) * .184);line-height:1;font-weight:750;letter-spacing:.025em;text-box:trim-both cap alphabetic}
+.brand img {display:block;width:var(--logo-width);height:auto}
 nav {display:flex;flex-wrap:wrap;gap:.55rem 1.4rem}
 nav a {font-weight:650;font-size:.94rem;text-decoration:none}
 nav a:hover {text-decoration:underline}
